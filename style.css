@@ -538,3 +538,34 @@ footer hr {
     }
 
 }
+/* Your previous CSS code */
+
+body {
+    background: #080d1a;
+}
+
+/* Your previous responsive CSS code */
+
+/* =================================
+   NEW HEADING COLORS
+================================= */
+
+main > section > h2 {
+    color: #38BDF8;
+}
+
+main > section > h3 {
+    color: #A78BFA;
+}
+
+article h3 {
+    color: #38BDF8;
+}
+
+article h4 {
+    color: #A78BFA;
+}
+
+strong {
+    color: #38BDF8;
+}
